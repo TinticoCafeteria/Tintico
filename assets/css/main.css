@@ -43,7 +43,7 @@ a {
 }
 
 a:hover {
-  color: #ec2727;
+  color: #8ccca4;
   text-decoration: none;
 }
 
@@ -1004,6 +1004,22 @@ section {
 .testimonials .swiper-pagination .swiper-pagination-bullet-active {
   background-color: var(--color-primary);
 }
+
+.logosRedes{
+  font-size: 5em;
+  justify-content: space-evenly;
+  padding: 5px;
+}
+
+.flagUsa{
+  width: 35px;
+}
+
+.flagBrz{
+  width: 26px;
+  margin-bottom: 3px;
+}
+
 
 /*--------------------------------------------------------------
 # Events Section
