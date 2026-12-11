@@ -5,9 +5,11 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Tintico Cafetaria</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Tintico Coffee Shop | Colombian Specialty Coffee in Palermo Soho</title>
+  <meta
+    content="Tintico Coffee Shop in Palermo Soho (Thames 2174, Buenos Aires). 100% Colombian specialty coffee, handmade bakery, pandebono and cakes. Mon–Sat 9 AM to 8 PM."
+    name="description">
+  <meta content="specialty coffee Palermo Soho, Colombian coffee Buenos Aires, Tintico Coffee Shop" name="keywords">
 
   <!-- Favicons -->
   <link href="assets/img/favicon-256x256-removebg-preview.png" rel="icon">
@@ -17,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600;1,700&family=Amatic+SC:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Amatic+SC:wght@400;700&family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet">
 
   <!-- Vendor CSS Files -->
@@ -27,16 +29,8 @@
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
-  <!-- Template Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Yummy
-  * Updated: Sep 18 2023 with Bootstrap v5.3.2
-  * Template URL: https://bootstrapmade.com/yummy-bootstrap-restaurant-website-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css?v=3" rel="stylesheet">
 </head>
 
 <body>
@@ -45,29 +39,31 @@
   <header id="header" class="header fixed-top d-flex align-items-center">
     <div class="container d-flex align-items-center justify-content-between">
 
-      <a href="index.html" class="logo d-flex align-items-center me-auto me-lg-0">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <img src="assets/img/logoTinticoCafeteria-removebg-preview.png" alt="">
-        <!-- <h1>Yummy<span>.</span></h1> -->
+      <a href="#hero" class="logo d-flex align-items-center me-auto me-lg-0">
+        <img src="assets/img/logoTinticoCafeteria-removebg-preview.png" alt="Tintico Coffee Shop Logo">
       </a>
 
       <nav id="navbar" class="navbar">
         <ul>
-          <li><a href="#hero">Start</a></li>
-          <li><a href="#about">Us</a></li>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
           <li><a href="#menu">Menu</a></li>
           <li><a href="#chefs">Our Team</a></li>
           <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#testimonials">Networks</a></li>
-          <li><a href="usa.html"><img src="assets/img/testimonials/flagUS.png" alt="flaUs" class="flagUsa "></a></li>
-          <li><a href="brazil.html"><img src="assets/img/testimonials/flagBrz.png" alt="flaBrazil" class="flagBrz "></a></li>
-          <li><a href="index.html"><img src="assets/img/testimonials/flagArg.png" alt="flaBrazil" class="flagBrz "></a></li>
+          <li><a href="#contact">Location</a></li>
+          <li><a href="usa.html" title="English"><img src="assets/img/testimonials/flagUS.png" alt="English" class="flagUsa"></a></li>
+          <li><a href="brazil.html" title="Português"><img src="assets/img/testimonials/flagBrz.png" alt="Português" class="flagBrz"></a></li>
+          <li><a href="index.html" title="Español"><img src="assets/img/testimonials/flagArg.png" alt="Español" class="flagBrz"></a></li>
         </ul>
       </nav><!-- .navbar -->
 
-      <a class="btn-book-a-table bi bi-whatsapp" href="https://wa.me/5491124004090" target="_blank"> Contact Us</a>
-      <i class="mobile-nav-toggle mobile-nav-show bi bi-list"></i>
-      <i class="mobile-nav-toggle mobile-nav-hide d-none bi bi-x"></i>
+      <a class="btn-book-a-table"
+        href="https://wa.me/5491124004090?text=Hi%20Tintico%2C%20I%20would%20like%20to%20ask%20about%20your%20menu."
+        target="_blank" rel="noopener noreferrer">
+        <i class="bi bi-whatsapp"></i> <span>WhatsApp</span>
+      </a>
+      <i class="mobile-nav-toggle mobile-nav-show bi bi-list" aria-label="Open menu"></i>
+      <i class="mobile-nav-toggle mobile-nav-hide d-none bi bi-x" aria-label="Close menu"></i>
 
     </div>
   </header><!-- End Header -->
@@ -75,20 +71,22 @@
   <!-- ======= Hero Section ======= -->
   <section id="hero" class="hero d-flex align-items-center section-bg">
     <div class="container">
-      <div class="row justify-content-between gy-5">
+      <div class="row justify-content-between align-items-center gy-4">
         <div
-          class="col-lg-5 order-2 order-lg-1 d-flex flex-column justify-content-center align-items-center align-items-lg-start text-center text-lg-start">
-          <h2 data-aos="fade-up">We do not sell coffee<br>we sell experiences</h2>
-          <p data-aos="fade-up" data-aos-delay="100">Tintico is a specialty coffee shop, oriented towards good service
-            and people's satisfaction, inspired by the Colombian tradition of sharing good times over a delicious Tinto
-            (coffee).</p>
-          <div class="d-flex" data-aos="fade-up" data-aos-delay="200">
+          class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center align-items-center align-items-lg-start text-center text-lg-start">
+          <h1 data-aos="fade-up">We don't sell coffee<br><span>we sell experiences</span></h1>
+          <p data-aos="fade-up" data-aos-delay="100">Tintico is a specialty coffee shop in Palermo Soho, inspired by
+            the Colombian tradition of sharing great moments over a delicious Tinto (coffee).</p>
+          <div class="d-flex flex-wrap justify-content-center justify-content-lg-start align-items-center gap-3"
+            data-aos="fade-up" data-aos-delay="200">
+            <a href="#menu" class="btn-book-a-table">Explore Menu</a>
             <a href="assets/img/videoIndex1.mp4" class="glightbox btn-watch-video d-flex align-items-center"><i
                 class="bi bi-play-circle"></i><span>Watch Video</span></a>
           </div>
         </div>
-        <div class="col-lg-5 order-1 order-lg-2 text-center text-lg-start">
-          <img src="assets/img/tazaImgInicio.png" class="img-fluid" alt="" data-aos="zoom-out" data-aos-delay="300">
+        <div class="col-lg-5 order-1 order-lg-2 text-center">
+          <img src="assets/img/tazaImgInicio.png" class="img-fluid hero-cup" alt="Tintico specialty coffee cup"
+            data-aos="zoom-out" data-aos-delay="200">
         </div>
       </div>
     </div>
@@ -102,16 +100,17 @@
 
         <div class="section-header">
           <h2>About Us</h2>
-          <p>¡Learn a little more !<span> ¡About Us!</span></p>
+          <p>Learn a little more <span>About Us</span></p>
         </div>
 
-        <div class="row gy-4">
-          <div class="col-lg-7 position-relative about-img" style="background-image: url(assets/img/aboutUs2.jpg) ;"
-            data-aos="fade-up" data-aos-delay="150">
-
+        <div class="row gy-4 align-items-stretch">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="150">
+            <div class="position-relative about-img" style="background-image: url(assets/img/aboutUs2.jpg);">
+              <a href="assets/img/videoIndex2.mp4" class="glightbox play-btn" aria-label="Watch video about Tintico"></a>
+            </div>
           </div>
-          <div class="col-lg-5 d-flex align-items-end" data-aos="fade-up" data-aos-delay="300">
-            <div class="content ps-0 ps-lg-5">
+          <div class="col-lg-6 d-flex align-items-center" data-aos="fade-up" data-aos-delay="250">
+            <div class="content ps-0 ps-lg-4">
               <p class="fst-italic">
                 Welcome to TINTICO, where the passion for coffee and dedication to our customers are intertwined in a
                 unique experience.
@@ -127,9 +126,6 @@
                   for coffee and good food. Thank you for being part of our history and for allowing us to be your
                   choice for those special and everyday moments.</li>
               </ul>
-              <div class="position-relative mt-4 pt-5">
-                <a href="assets/img/videoIndex2.mp4" class="glightbox play-btn"></a>
-              </div>
             </div>
           </div>
         </div>
@@ -714,13 +710,7 @@
           <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
             <div class="chef-member">
               <div class="member-img">
-                <img src="assets/img/BelénBrunetti.jpg" class="img-fluid" alt="">
-                <div class="social">
-                  <a href=""><i class="bi bi-twitter"></i></a>
-                  <a href=""><i class="bi bi-facebook"></i></a>
-                  <a href=""><i class="bi bi-instagram"></i></a>
-                  <a href=""><i class="bi bi-linkedin"></i></a>
-                </div>
+                <img src="assets/img/BelénBrunetti.jpg" class="img-fluid" loading="lazy" alt="Belén Brunetti">
               </div>
               <div class="member-info">
                 <h4>Belén Brunetti</h4>
@@ -733,18 +723,12 @@
           <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
             <div class="chef-member">
               <div class="member-img">
-                <img src="assets/img/YamilaQuiró.jpg " class="img-fluid" alt="">
-                <div class="social">
-                  <a href=""><i class="bi bi-twitter"></i></a>
-                  <a href=""><i class="bi bi-facebook"></i></a>
-                  <a href=""><i class="bi bi-instagram"></i></a>
-                  <a href=""><i class="bi bi-linkedin"></i></a>
-                </div>
+                <img src="assets/img/YamilaQuiró.jpg" class="img-fluid" loading="lazy" alt="Yamila Quiró">
               </div>
               <div class="member-info">
                 <h4>Yamila Quiró</h4>
-                <p>Yamila is a fan of flavors, a rigorous sommelier, her judgment favors us and her contribution in the
-                  operational part is essential.</p>
+                <p>Yamila is passionate about flavors and a rigorous sommelier; her judgment enriches us and her
+                  contribution to operations is essential.</p>
               </div>
             </div>
           </div><!-- End Chefs Member -->
@@ -752,37 +736,25 @@
           <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
             <div class="chef-member">
               <div class="member-img">
-                <img src="assets/img/CatalinaSuarez.jpg" class="img-fluid" alt="">
-                <div class="social">
-                  <a href=""><i class="bi bi-twitter"></i></a>
-                  <a href=""><i class="bi bi-facebook"></i></a>
-                  <a href=""><i class="bi bi-instagram"></i></a>
-                  <a href=""><i class="bi bi-linkedin"></i></a>
-                </div>
+                <img src="assets/img/CatalinaSuarez.jpg" class="img-fluid" loading="lazy" alt="Catalina Suarez">
               </div>
               <div class="member-info">
                 <h4>Catalina Suarez</h4>
-                <p>Catalina is a barista, a Colombian lover of good coffee and with a captivating and fun personality
-                  that generates an atmosphere conducive to teamwork.</p>
+                <p>Catalina is a barista, a Colombian lover of good coffee with a captivating and fun personality
+                  that creates a warm atmosphere for teamwork.</p>
               </div>
             </div>
           </div>
 
-          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="400">
             <div class="chef-member">
               <div class="member-img">
-                <img src="assets/img/StevenSuarez.jpg" class="img-fluid" alt="">
-                <div class="social">
-                  <a href=""><i class="bi bi-twitter"></i></a>
-                  <a href=""><i class="bi bi-facebook"></i></a>
-                  <a href=""><i class="bi bi-instagram"></i></a>
-                  <a href=""><i class="bi bi-linkedin"></i></a>
-                </div>
+                <img src="assets/img/StevenSuarez.jpg" class="img-fluid" loading="lazy" alt="Steven Suarez">
               </div>
               <div class="member-info">
                 <h4>Steven Suarez</h4>
-                <p>Steven is a barista at Tintico, a Colombian passionate about coffee, in addition to helping with the
-                  operational side, he also helps with the administration.</p>
+                <p>Steven is a barista at Tintico, a Colombian passionate about coffee; in addition to helping with
+                  operations, he also supports administration.</p>
               </div>
             </div>
           </div><!-- End Chefs Member -->
@@ -844,12 +816,12 @@
         <div class="row gy-4">
 
           <div class="col-md-4">
-            <div class="info-item  d-flex align-items-center">
-              <i class="icon bi bi-map flex-shrink-0"></i>
+            <div class="info-item d-flex align-items-center">
+              <i class="icon bi bi-geo-alt flex-shrink-0"></i>
               <div>
                 <h3>Address</h3>
-                <p>Thames 2174, Palermo Soho.
-                  CABA</p>
+                <p><a href="https://maps.google.com/?q=Tintico+Thames+2174+Palermo+Soho+CABA" target="_blank"
+                    rel="noopener noreferrer">Thames 2174, Palermo Soho, CABA</a></p>
               </div>
             </div>
           </div><!-- End Info Item -->
@@ -859,30 +831,28 @@
               <i class="icon bi bi-envelope flex-shrink-0"></i>
               <div>
                 <h3>Email</h3>
-                <p>Cafeteria.tintico@gmail.com</p>
+                <p><a href="mailto:cafeteria.tintico@gmail.com">cafeteria.tintico@gmail.com</a></p>
               </div>
             </div>
           </div><!-- End Info Item -->
 
           <div class="col-md-4">
-            <div class="info-item  d-flex align-items-center">
-              <i class="icon bi bi-telephone flex-shrink-0"></i>
+            <div class="info-item d-flex align-items-center">
+              <i class="icon bi bi-whatsapp flex-shrink-0"></i>
               <div>
-                <h3>Phone</h3>
-                <p>(+54) 9 1124004090</p>
+                <h3>Phone / WhatsApp</h3>
+                <p><a href="tel:+5491124004090">(+54) 9 11 2400-4090</a></p>
               </div>
             </div>
           </div><!-- End Info Item -->
 
-          <!-- End Info Item -->
-
         </div>
 
-        <div class="row">
+        <div class="mt-4">
           <iframe
+            title="Tintico Coffee Shop location in Palermo Soho, Buenos Aires"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.796362959839!2d-58.428090025655216!3d-34.584018856455685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb54c9e75e461%3A0xfc75badbd5762e96!2sTintico!5e0!3m2!1ses-419!2sar!4v1703343748664!5m2!1ses-419!2sar"
-            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"></iframe>
+            class="map-embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div><!-- End Google Maps -->
 
       </div>
@@ -921,20 +891,21 @@
         <div class="col-lg-3 col-md-6 footer-links d-flex">
           <i class="bi bi-clock icon"></i>
           <div>
-            <h4>Attention schedule</h4>
+            <h4>Opening Hours</h4>
             <p>
-              <strong>Monday-Saturday: 9AM</strong> - "20"PM<br>
-              Sunday: closed
+              <strong>Mon–Sat:</strong> 9:00 AM – 8:00 PM<br>
+              Sunday: Closed
             </p>
           </div>
         </div>
 
         <div class="col-lg-3 col-md-6 footer-links">
-          <h4>follow us</h4>
+          <h4>Follow Us</h4>
           <div class="social-links d-flex">
-            <a href="https://www.facebook.com/profile.php?id=100085474340767" target="_blank" class="facebook"><i class="bi bi-facebook"></i></a>
-            <a href="https://www.instagram.com/tintico.cafeteria/" target="_blank" class="instagram"><i class="bi bi-instagram"></i></a>
-            <a href="https://www.tiktok.com/@tintico8" target="_blank" class="tiktok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://wa.me/5491124004090" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=100085474340767" target="_blank" rel="noopener noreferrer" class="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/tintico.cafeteria/" target="_blank" rel="noopener noreferrer" class="instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com/@tintico8" target="_blank" rel="noopener noreferrer" class="tiktok" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
           </div>
         </div>
 
@@ -943,21 +914,16 @@
 
     <div class="container">
       <div class="copyright">
-        &copy; Copyright <strong><span>Tintico Cafeteria</span></strong>. All rights reserved
+        &copy; Copyright <strong><span>Tintico Coffee Shop</span></strong>. All rights reserved
       </div>
       <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/yummy-bootstrap-restaurant-website-template/ -->
-        Designed by <a href="https://richarddlb.github.io/Portfolio/">Richard Lopez</a>
+        Designed by <a href="https://richarddlb.github.io/Portfolio/" target="_blank" rel="noopener noreferrer">Richard Lopez</a>
       </div>
     </div>
 
   </footer><!-- End Footer -->
-  <!-- End Footer -->
 
-  <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i
+  <a href="#" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i
       class="bi bi-arrow-up-short"></i></a>
 
   <div id="preloader"></div>
@@ -968,10 +934,9 @@
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
 
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <!-- Main JS File -->
+  <script src="assets/js/main.js?v=2"></script>
 
 </body>
 
